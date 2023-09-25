@@ -1,5 +1,5 @@
 ## Install DASS
-First, enter Pedia Docker:
+First, enter DASS Docker:
 ```
 # Clone all the submodules
 make sync
