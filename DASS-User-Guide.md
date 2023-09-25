@@ -48,7 +48,7 @@ Options:
   --target=TARGET       Target device: zynq/xcvu, Default=zynq
 ```
 
-Try DASS (baseline)
+## Try DASS (baseline)
 Now try some examples. Most examples are under `/workspace/dass/dhls/Regression_test/examples`
 For example, let's try `gsum`: (replace `d>=0` in the code with `d>0` otherwise DASS will fail...)
 ```
